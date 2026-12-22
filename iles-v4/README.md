@@ -8,7 +8,7 @@ Onze îles fantômes : Sandy Island, Bermeja, Aurora, Thompson, Pepys, Hy-Brasil
 
 ## Ce que contient ce dossier
 - `RAPPORT.md` : rapport final v4 (ménage, voix, musique, caméra, image, vérification, contrôles, limites).
-- `verification_plans.tsv` : fiche des 243 plans (chapitre, début, durée, type, mouvement, source, licence, définition, netteté, couleur, saturation, texte lisible, défaut, inspecté).
+- `verification_plans_1-122.tsv` et `verification_plans_123-243.tsv` : fiche des 243 plans (chapitre, début, durée, type, mouvement, source, licence, définition, netteté, couleur, saturation, texte lisible, défaut, inspecté), en deux parties à cause de la limite de taille de l'API ; la version en un seul fichier est `verification_plans.tsv` (57 313 o) dans le dossier Dropbox du film.
 - `README.md` : ce fichier.
 
 ## Matière
@@ -36,4 +36,5 @@ Voix au-dessus du lit : médiane 20,6 dB (cible 17–20), p10 15,1 dB. 0,5 s ent
 
 ## Livrables hors dépôt
 - `out/master_1080p.mp4` (2 594,7 Mo, SHA-256 `7aa171ec…c7be`) et `out/master_720p.mp4` (703,9 Mo) sur la machine de production.
+- Dossier Dropbox `/Films/iles-qui-n-existent-pas/v4/` : `RAPPORT.md`, `verification_plans.tsv` (et le master 720p si le dépôt a abouti).
 - Archives `out/archive/master_*_v4.mp4` (liens durs), `site/`, `deploy/`, `work/v4/` (rapports et journaux de contrôle).
