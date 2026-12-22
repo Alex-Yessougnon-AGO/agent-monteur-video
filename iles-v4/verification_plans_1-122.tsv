@@ -1,0 +1,123 @@
+plan	chapitre	debut_s	duree_s	type	mouvement	source	licence	definition_source	nettete_laplacien	couleur_moyenne_RGB	saturation_moyenne	texte_lisible	defaut	inspecte
+1	C1	0.25	6.27	real	real	Mixkit 2091 — turquoise ocean background with foaming waves	Mixkit Stock Video Free License	1920×1080	614.2	94,117,110	0.26	sans objet	aucun	oui
+2	C1	6.52	3.0	doc	push	Mappemonde médiévale (copie Beatus), domaine public, Wikimedia Commons (`work/pd_pool/p270.jpg`)	Public domain	2105×1161	3092.3	172,152,116	0.35	sans objet	aucun	oui
+3	C1	9.52	7.48	real	real	Mixkit 42498 — view of the ocean from the top of a peninsula	Mixkit Stock Video Free License	1920×1080	188.1	76,126,140	0.50	sans objet	aucun	oui
+4	C1	17.0	3.3	doc	pan_r	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p004.jpg`)	domaine public	?	93.0	161,197,194	0.32	sans objet	aucun	oui
+5	C2	20.3	3.67	doc	push	Sandy Island on 1908 chart.jpg (`work/pd_pool/p368.jpg`)	Public domain	1500×1116	1287.9	189,187,173	0.12	oui	aucun	oui
+6	C2	23.97	1.65	doc	pull	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p006.jpg`)	domaine public	?	1180.5	205,200,184	0.11	sans objet	aucun	oui
+7	C2	25.62	3.46	doc	pan_l	Carte de l'Amirauté britannique, 1908, extrait « Sandy Island » ; domaine public, Wikimedia Commons (`work/v4/docs/Sandy_Island_1908.jpg`)	domaine public	?	1191.5	198,196,179	0.11	sans objet	aucun	oui
+8	C2	29.08	3.63	doc	carton	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p008.png`)	domaine public	?	153.2	39,43,75	0.48	oui	aucun	oui
+9	C2	32.71	6.15	real	real	Mixkit 2890 — small island surrounded by turquoise sea	Mixkit Stock Video Free License	1920×1080	489.1	159,210,189	0.30	sans objet	aucun	oui
+10	C2	38.86	2.46	doc	push	Carte marine ancienne avec alignements et sondes, domaine public (`work/pd_pool/p009.jpg`)	CC0	1976×1379	1988.4	165,183,198	0.22	sans objet	aucun	oui
+11	C2	41.32	2.82	doc	drift	Carte marine ancienne, relevé et graticule, domaine public (`work/pd_pool/p128.jpg`)	Public domain	13098×10617	1662.7	223,218,197	0.12	sans objet	aucun	oui
+12	C2	44.15	3.9	doc	pull	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p012.jpg`)	domaine public	?	570.3	153,146,113	0.27	sans objet	aucun	oui
+13	C2	48.04	1.56	doc	pan_r	James H. Wheldon - Whaling Ships Diana and Anne in the Arctic.jpg (`work/pd_pool/p086.jpg`)	Public domain	1600×1046	942.2	167,176,180	0.11	sans objet	aucun	oui
+14	C2	49.6	6.9	real	real	Mixkit 4680 — sailboat in the open sea during a sunny day	Mixkit Stock Video Free License	1920×1080	134.1	76,124,137	0.47	sans objet	aucun	oui
+15	C2	56.5	2.93	doc	push	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p015.jpg`)	domaine public	?	139.6	95,85,72	0.28	sans objet	aucun	oui
+16	C2	59.43	2.96	doc	pan_r	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p016.jpg`)	domaine public	?	2045.3	161,163,159	0.06	sans objet	aucun	oui
+17	C2	62.4	3.56	doc	pull	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p017.jpg`)	domaine public	?	1038.3	82,63,48	0.59	sans objet	aucun	oui
+18	C2	65.96	2.47	doc	pan_l	Ortelius - Maris Pacifici 1589.jpg (`work/pd_pool/p023.jpg`)	Public domain	4001×2771	12809.9	156,155,147	0.10	sans objet	aucun	oui
+19	C2	68.42	2.83	doc	push	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p019.jpg`)	domaine public	?	661.6	121,128,126	0.17	sans objet	aucun	oui
+20	C2	71.25	3.39	doc	drift	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p020.jpg`)	domaine public	?	290.3	136,138,138	0.08	sans objet	aucun	oui
+21	C2	74.64	2.88	doc	pull	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p021.jpg`)	domaine public	?	984.2	243,241,225	0.08	sans objet	aucun	oui
+22	C2	77.52	6.1	real	real	Mixkit 50186 — boat sailing slowly in the sea seen from the heights	Mixkit Stock Video Free License	1920×1080	310.7	59,96,103	0.45	sans objet	aucun	oui
+23	C2	83.62	2.81	doc	pan_r	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p023.jpg`)	domaine public	?	526.7	99,95,83	0.33	sans objet	aucun	oui
+24	C2	86.43	2.6	doc	push	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p024.jpg`)	domaine public	?	618.9	145,141,126	0.21	sans objet	aucun	oui
+25	C2	89.03	3.31	doc	pan_r	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p025.jpg`)	domaine public	?	447.8	102,80,34	0.67	sans objet	saturation élevée	oui
+26	C2	92.34	3.6	doc	pull	Photographie réelle, Wikimedia Commons (voir out/credits_images.md) (`work/v4/commons/p026.jpg`)	domaine public	?	1599.7	64,82,93	0.47	sans objet	aucun	oui
+27	C2	95.94	6.37	real	real	Mixkit 44372 — sea water texture waving	Mixkit Stock Video Free License	1920×1080	67.2	29,48,46	0.45	sans objet	aucun	oui
+28	C2	102.31	4.23	data	build	graphique codé (Pillow/numpy/ffmpeg) — source à l'image	code original (source citée à l'image)	1920×1080 natif	491.4	12,71,154	0.91	oui	saturation élevée	oui
+29	C2	106.54	3.2	doc	pan_l	Archive du domaine public (voir out/credits_images.md) (`work/images_raw/ai_029.jpg`)	domaine public	?	413.6	125,140,142	0.38	sans objet	aucun	oui
+30	C2	109.74	6.86	real	real	Mixkit 44397 — rock formations in the sea in a view from above	Mixkit Stock Video Free License	1920×1080	395.7	44,65,61	0.40	sans objet	aucun	oui
+31	C2	116.59	6.69	real	real	Mixkit 51453 — waves hitting a small cliff in the sea	Mixkit Stock Video Free License	1920×1080	275.0	80,122,121	0.38	sans objet	aucun	oui
+32	C2	123.28	4.22	doc	carton	"1761 Homann Heirs Map of Iceland ""Insulae Islandiae"" - Geographicus - Islandiae-hmhr-1761.jpg (`work/pd_pool/p359.jpg`)"	Public domain	2500×2012	6995.8	177,178,154	0.16	oui	aucun	oui
+33	C2	127.5	5.67	doc	push	150132main image feature 589 alaska.jpg (`work/pd_pool/p319.jpg`)	Public domain	5600×4400	985.7	40,50,46	0.54	sans objet	aucun	oui
+34	C2	133.17	3.36	doc	carton	Antique compass (11567429394).jpg (`work/pd_pool/p163.jpg`)	CC BY 2.0	2040×3047	2034.8	89,76,65	0.32	oui	aucun	oui
+35	C2	136.53	6.82	real	real	Mixkit 44373 — sunset in an aerial shot over the sea	Mixkit Stock Video Free License	1920×1080	84.6	92,98,93	0.12	sans objet	aucun	oui
+36	C2	143.35	3.04	doc	drift	Planisphère ancien en deux hémisphères, domaine public (`work/pd_pool/p373.jpg`)	Public domain	3088×2170	8996.9	180,172,151	0.18	sans objet	aucun	oui
+37	C2	146.39	4.35	doc	pull	6m Sea Level Rise.jpg (`work/pd_pool/p336.jpg`)	Public domain	2048×1024	728.6	35,34,43	0.67	sans objet	saturation élevée	oui
+38	C3	150.74	3.37	doc	carton	1780 Raynal and Bonne Map of the West Indies, Caribbean, and Gulf of Mexico - Geographicus - GolfeDuMexique-bonne-1780.jpg (`work/pd_pool/p013.jpg`)	Public domain	2500×1717	12472.0	172,172,168	0.07	oui	aucun	oui
+39	C3	154.11	1.79	doc	pan_r	The north east shore of the Gulph of Mexico. LOC 75693439.jpg (`work/pd_pool/p016.jpg`)	Public domain	24743×9174	682.1	215,208,184	0.15	sans objet	aucun	oui
+40	C3	155.9	4.44	doc	push	HHBHM V2 D019 New Spain in the 16th century.jpg (`work/pd_pool/p022.jpg`)	Public domain	3618×1842	3967.7	222,224,221	0.02	sans objet	aucun	oui
+41	C3	160.34	2.78	doc	pan_r	Sediment off the Yucatan Peninsula.jpg (`work/pd_pool/p031.jpg`)	Public domain	2400×2000	2471.6	41,61,49	0.52	sans objet	aucun	oui
+42	C3	163.12	1.6	doc	pull	1882 Map Yucatan Charnay.jpg (`work/pd_pool/p024.jpg`)	Public domain	1500×1395	2947.6	212,215,205	0.05	sans objet	aucun	oui
+43	C3	164.72	3.46	doc	carton	Rose des vents d'un portulan, domaine public (`work/pd_pool/p390.jpg`)	Public domain	1459×1434	3586.4	184,179,166	0.16	oui	aucun	oui
+44	C3	168.18	2.95	doc	pan_l	Wireless Hill, Macquarie Island, Australia - 1911-1914.jpg (`work/pd_pool/p291.jpg`)	Public domain	4485×3349	307.2	116,116,103	0.13	sans objet	aucun	oui
+45	C3	171.13	2.46	doc	push	Carte du golfe du Mexique avec l'île Bermeja, domaine public, Wikimedia Commons (`work/v4/docs/Bermeja.jpg`)	domaine public	?	4016.3	201,188,159	0.23	sans objet	aucun	oui
+46	C3	173.59	2.81	doc	drift	(Chart of the Gulf Coast from Pensacola to Atchafalaya River. LOC 75693438.jpg (`work/pd_pool/p012.jpg`)	Public domain	12418×8978	1562.5	196,183,152	0.22	sans objet	aucun	oui
+47	C3	176.4	3.42	doc	pull	Carte ancienne avec limites et côtes, domaine public (`work/pd_pool/p015.jpg`)	Public domain	1536×886	1689.3	207,196,171	0.18	sans objet	aucun	oui
+48	C3	179.83	3.42	doc	pan_r	Carte du golfe du Mexique et des Caraïbes, domaine public (`work/pd_pool/p017.jpg`)	Public domain	9828×6869	3171.7	184,185,163	0.13	sans objet	aucun	oui
+49	C3	183.24	1.46	doc	push	Foggy Pier (142897637).jpeg (`work/pd_pool/p465.jpg`)	CC BY 3.0	2048×1365	116.0	147,150,146	0.04	sans objet	aucun	oui
+50	C3	184.7	3.15	doc	pan_r	Mexico - Yucatan Peninsula Progreso 2013.jpg (`work/pd_pool/p030.jpg`)	CC BY 2.0	5184×3456	1059.9	94,99,93	0.24	sans objet	aucun	oui
+51	C3	187.86	1.73	doc	pull	RRS Discovery Leaving Liverpool.jpg (`work/pd_pool/p406.jpg`)	CC BY 2.0	3871×1852	1468.8	195,198,196	0.10	sans objet	aucun	oui
+52	C3	189.59	4.25	doc	pan_l	Main reading room of the Library of Congress - 1.jpg (`work/pd_pool/p308.jpg`)	CC BY 4.0	2798×3731	2190.8	138,119,91	0.38	sans objet	aucun	oui
+53	C3	193.84	3.36	doc	push	Carte marine quadrillée (sondes et relèvements), domaine public (`work/pd_pool/p122.jpg`)	Public domain	12072×8152	873.0	205,191,164	0.19	sans objet	aucun	oui
+54	C3	197.21	6.12	real	real	Mixkit 50229 — the sea to the horizon in an aerial view from	Mixkit Stock Video Free License	1920×1080	274.2	131,155,172	0.24	sans objet	aucun	oui
+55	C3	203.32	2.77	data	build	graphique codé (Pillow/numpy/ffmpeg) — source à l'image	code original (source citée à l'image)	1920×1080 natif	512.1	12,71,155	0.91	oui	saturation élevée	oui
+56	C3	207.1	3.66	doc	drift	"4 mémoires de C. S. Rafinesque - ""Analyse des découvertes géographiques et ethnographiques du capitaine Benjamin Morrell, de New York, entre les années 1822 et 1831, durant 4 voyages dans l'Océan... - btv1b10871966z (08 of 19).jpg (`work/pd_pool/p063.jpg`)"	Public domain	6176×4963	7379.9	173,177,173	0.04	sans objet	aucun	oui
+57	C3	210.76	2.43	doc	pull	1814 Thomson Map of the Atlantic Ocean - Geographicus - Atlantic-t-1814.jpg (`work/pd_pool/p034.jpg`)	Public domain	5000×3990	3024.5	223,223,211	0.07	sans objet	aucun	oui
+58	C3	213.19	3.05	doc	pan_r	Map of the United States. Hartd., Published By Case Tiffany & Company 1850. (IA dr map-of-the-united-states-hartd-published-by-case-tiffany-company-1850-3930000).jpg (`work/pd_pool/p018.jpg`)	Public domain	8019×7830	3603.8	158,146,110	0.30	sans objet	aucun	oui
+59	C3	216.24	1.72	doc	push	Ca. 1510 Egerton Portolan chart of the Atlantic Ocean.jpg (`work/pd_pool/p059.jpg`)	Public domain	10389×6332	3642.3	219,219,198	0.10	sans objet	aucun	oui
+60	C3	217.96	4.25	doc	pan_r	Blaeu - Atlas of Scotland 1654 - CATHENESIA - Caithness.jpg (`work/pd_pool/p381.jpg`)	Public domain	6209×4617	4300.0	189,180,160	0.16	sans objet	aucun	oui
+61	C3	222.22	4.48	doc	pull	Nordenskiöld 1897 Figure 53 Atlantic Frisius 1525 Page130.jpg (`work/pd_pool/p061.jpg`)	Public domain	2708×2139	5456.3	162,164,158	0.05	sans objet	aucun	oui
+62	C4	226.7	3.69	doc	carton	Chart of the South Atlantic Ocean from the Equator to 65° South Latitude. According to the latest surveys and Observations - btv1b53098744v.jpg (`work/pd_pool/p037.jpg`)	Public domain	8168×11857	1195.4	193,189,175	0.13	oui	aucun	oui
+63	C4	230.39	7.04	real	real	Mixkit 1941 — a boat sailing in the bay	Mixkit Stock Video Free License	1920×1080	232.0	82,93,89	0.25	sans objet	aucun	oui
+64	C4	237.42	1.61	doc	pan_l	Antarctica, Bouvet Island, discovery map 1739.jpg (`work/pd_pool/p038.jpg`)	Public domain	3836×2916	4868.8	197,198,174	0.13	sans objet	aucun	oui
+65	C4	239.03	4.54	doc	push	Carl Baagøe - Sejlskibe ved solnedgang - 1878.jpg (`work/pd_pool/p188.jpg`)	Public domain	3420×2301	698.2	176,184,176	0.11	sans objet	aucun	oui
+66	C4	243.57	2.98	doc	drift	Carte marine de l'Atlantique sud, domaine public (`work/pd_pool/p265.jpg`)	Public domain	7431×5757	908.7	212,210,194	0.09	sans objet	aucun	oui
+67	C4	246.56	3.64	doc	pull	Ship Trapped in Pack Ice by William C. Bradford, c. 1871, oil on canvas, Saint Louis Art Museum.jpg (`work/pd_pool/p403.jpg`)	CC0	4518×2703	401.8	115,103,95	0.21	sans objet	aucun	oui
+68	C4	250.19	1.73	doc	pan_r	(Barcelona) A Rough Sea off Brighton or Deal - William Turner in Tate Britain.jpg (`work/pd_pool/p173.jpg`)	Public domain	5632×3802	1532.4	135,137,137	0.15	sans objet	aucun	oui
+69	C4	251.93	7.31	real	real	Mixkit 40078 — ships sailing through the sea around an archipelago	Mixkit Stock Video Free License	1920×1080	76.5	55,67,68	0.27	sans objet	aucun	oui
+70	C4	259.24	2.99	doc	push	Iceberg in North Star Bay, Greenland.jpg (`work/pd_pool/p114.jpg`)	Public domain	3747×3178	540.2	50,54,86	0.47	sans objet	aucun	oui
+71	C4	262.23	3.59	doc	pan_r	Endurance trapped in pack ice.jpg (`work/pd_pool/p400.jpg`)	Public domain	2408×1804	702.4	117,121,117	0.07	sans objet	aucun	oui
+72	C4	265.82	3.03	doc	pull	USS Prairie Logbook 1914-04-21 1112 IMG 3024.jpg (`work/pd_pool/p103.jpg`)	Public domain	2016×1512	2395.0	181,176,160	0.12	sans objet	aucun	oui
+73	C4	268.85	6.62	real	real	Mixkit 3404 — frozen lake in cold weather and snow	Mixkit Stock Video Free License	1920×1080	190.6	165,168,164	0.04	sans objet	aucun	oui
+74	C4	275.47	2.74	doc	pan_l	Portolan chart of the Mediterranean Sea, the North Atlantic Ocean, the Black Sea, and the northwestern African coast.Attributed to the circle of Vesconte Maggiolo.jpg (`work/pd_pool/p095.jpg`)	Public domain	11560×8610	4494.5	192,188,189	0.09	sans objet	aucun	oui
+75	C4	278.21	1.74	doc	push	1747 Bowen Map of the North Atlantic Islands, Greenland, Iceland, Faroe Islands (Maelstrom) - Geographicus - OldGreenland-bowen-1747.jpg (`work/pd_pool/p358.jpg`)	Public domain	2110×3000	5584.8	195,184,159	0.20	sans objet	aucun	oui
+76	C4	279.95	3.81	doc	drift	Iceland Coronelli.jpg (`work/pd_pool/p361.jpg`)	Public domain	6324×4456	3126.4	178,172,152	0.16	sans objet	aucun	oui
+77	C4	283.76	3.1	doc	pull	Manihi Atoll (ISS006-E-37110).jpg (`work/pd_pool/p437.jpg`)	Public domain	3024×2000	183.4	39,57,74	0.49	sans objet	aucun	oui
+78	C4	286.86	7.4	real	real	Mixkit 5012 — rocky cape seen from above	Mixkit Stock Video Free License	1920×1080	579.6	90,113,120	0.29	sans objet	aucun	oui
+79	C4	294.26	3.54	doc	pan_r	Antarctica, Bouvet Island, discovery map 1754.jpg (`work/pd_pool/p039.jpg`)	Public domain	3896×3088	6986.8	184,179,151	0.18	sans objet	aucun	oui
+80	C4	297.8	4.37	doc	push	Amundsen's expedition at the South Pole - LOC 3b17882u.jpg (`work/pd_pool/p206.jpg`)	Public domain	1505×1042	388.9	106,109,105	0.06	sans objet	aucun	oui
+81	C4	302.17	3.73	doc	pan_r	Upsala glacier near icebergs.jpg (`work/pd_pool/p306.jpg`)	CC BY 3.0	2272×1704	148.4	113,149,167	0.36	sans objet	aucun	oui
+82	C4	305.89	4.47	doc	pull	Sailors on Deck of Ship (from Scrapbook) MET 217642.jpg (`work/pd_pool/p242.jpg`)	CC0	1639×1001	678.1	198,201,197	0.03	sans objet	aucun	oui
+83	C4	310.37	4.1	doc	pan_l	Edvard Munch - Ship’s Deck in Storm - MM.M.00394 - Munch Museum.jpg (`work/pd_pool/p241.jpg`)	Public domain	2000×1228	1045.5	117,115,99	0.22	sans objet	aucun	oui
+84	C4	314.47	4.92	doc	push	A halt in Collinson's fjord, Baldwin-Ziegler Polar Expedition, April 1902 LCCN2011645317.jpg (`work/pd_pool/p198.jpg`)	Public domain	6784×4908	710.6	145,151,142	0.08	sans objet	aucun	oui
+85	C4	319.4	3.38	doc	carton	Carte marine avec graticule, domaine public (`work/pd_pool/p126.jpg`)	Public domain	15020×10418	924.0	217,209,188	0.14	oui	aucun	oui
+86	C4	322.77	7.04	real	real	Mixkit 50943 — white thick mist continuously flows at a fast pace	Mixkit Stock Video Free License	1920×1080	2.5	193,196,192	0.02	sans objet	image douce (netteté faible)	oui
+87	C4	329.81	3.82	doc	drift	Men-of-war and a yacht in harbour RMG BHC0997FXD.jpg (`work/pd_pool/p255.jpg`)	Public domain	3680×2099	3116.4	113,118,112	0.13	sans objet	aucun	oui
+88	C4	333.63	3.42	doc	pull	Europe and northern Africa. HM 29. PORTOLAN ATLAS, anonymous (Dieppe, 1547).A.jpg (`work/pd_pool/p140.jpg`)	Public domain	5573×4304	5658.6	169,168,149	0.15	sans objet	aucun	oui
+89	C4	337.05	1.3	doc	pan_r	Nautical chart of Mediterranean area, including Europe with British Isles and part of Scandinavia.jpg (`work/pd_pool/p094.jpg`)	Public domain	9410×6909	2530.6	190,172,140	0.27	sans objet	aucun	oui
+90	C4	338.35	3.04	doc	push	Ann Mills, a sailor. Line engraving by R. Graves. Wellcome V0007202.jpg (`work/pd_pool/p396.jpg`)	CC BY 4.0	2220×3204	5035.5	153,140,115	0.28	sans objet	aucun	oui
+91	C4	341.39	2.99	doc	pan_r	Admiralty Chart No 1337 Magellan Strait, Published 1869, Large Corrections 1906.jpg (`work/pd_pool/p276.jpg`)	Public domain	16340×13738	1430.4	218,209,178	0.18	sans objet	aucun	oui
+92	C4	344.38	3.77	doc	pull	Follower of Claude Lorrain, Harbor at Sunset, late 17th century, NGA 35092.jpg (`work/pd_pool/p189.jpg`)	CC0	4000×2927	851.4	95,90,53	0.48	sans objet	aucun	oui
+93	C4	348.15	6.58	real	real	Mixkit 28343 — forest covered by a mist seen from the air	Mixkit Stock Video Free License	1920×1080	35.7	70,73,65	0.19	sans objet	aucun	oui
+94	C4	354.73	3.7	doc	carton	Calm Sea MET DP147592.jpg (`work/pd_pool/p227.jpg`)	CC0	3741×3148	389.6	148,149,137	0.10	oui	aucun	oui
+95	C4	358.44	2.87	doc	pan_l	Overwintering op Nova Zembla, 1596-1597 Hoedaanig de Hollanders in de Jaaren 1596. en 1597. in Nova Zembla hebben overwintert (titel op object), RP-P-OB-44.071.jpg (`work/pd_pool/p355.jpg`)	CC0	6024×4620	6585.3	157,158,140	0.13	sans objet	aucun	oui
+96	C4	361.31	5.5	doc	push	Portolan chart of the Mediterranean and connecting seas. LOC 2010588182.jpg (`work/pd_pool/p096.jpg`)	Public domain	3975×8615	866.2	177,167,143	0.21	sans objet	aucun	oui
+97	C5	366.81	3.6	doc	carton	Carta Marina.jpeg (`work/pd_pool/p045.jpg`)	Public domain	5016×3715	7381.1	122,119,100	0.23	oui	aucun	oui
+98	C5	370.4	3.06	doc	drift	Lucas 1898 Plate 9 Frisland Lafreri annalsofvoyageso00luca 0289.jpg (`work/pd_pool/p363.jpg`)	Public domain	2865×4220	4586.4	144,122,80	0.45	sans objet	aucun	oui
+99	C5	373.46	6.98	real	real	Mixkit 44616 — flying over a misty mountain	Mixkit Stock Video Free License	1920×1080	111.6	136,148,130	0.18	sans objet	aucun	oui
+100	C5	380.45	4.08	doc	carton	Portulan d'Angelino Dulcert, 1325 (détail), domaine public, Wikimedia Commons (`work/v4/docs/Dalorto_1325.jpg`)	domaine public	?	924.9	176,159,125	0.29	oui	aucun	oui
+101	C5	384.52	4.15	doc	pull	1482 Cosmographia Germanus.JPG (`work/pd_pool/p130.jpg`)	Public domain	6055×4360	12420.6	141,133,120	0.28	sans objet	aucun	oui
+102	C5	388.67	3.04	doc	pan_r	Carta Marina Universalis Fries 1525 1530 Sheet 06.jpg (`work/pd_pool/p047.jpg`)	CC0	9802×6971	7751.1	176,175,159	0.11	sans objet	aucun	oui
+103	C5	391.72	1.49	doc	push	Mercator north pole 1595.jpg (`work/pd_pool/p377.jpg`)	Public domain	1700×1606	3667.2	192,188,168	0.16	sans objet	aucun	oui
+104	C5	393.21	4.66	doc	pan_r	Deck of Ship in Moonlight (from scrapbook) MET 217657.jpg (`work/pd_pool/p237.jpg`)	CC0	2431×2003	1045.0	105,109,105	0.08	sans objet	aucun	oui
+105	C5	397.87	2.54	doc	pull	Vilhelm Melbye - Seascape with sailing boats in the sunset (1860).jpg (`work/pd_pool/p191.jpg`)	Public domain	2000×1224	852.6	132,116,94	0.33	sans objet	aucun	oui
+106	C5	400.41	3.18	doc	pan_l	US-Soviet sailors on VJ Day.jpg (`work/pd_pool/p398.jpg`)	Public domain	1800×1401	326.5	54,58,54	0.22	sans objet	aucun	oui
+107	C5	403.59	2.27	real	real	Mixkit 1089 — foggy ocean landscape	Mixkit Stock Video Free License	1920×1080	189.9	156,171,176	0.12	sans objet	aucun	oui
+108	C5	405.86	2.81	doc	push	Dulcert, carte de 1339, fac-similé 1890 ; Norman B. Leventhal Map Center, domaine public (`work/v4/docs/lev_dulcert_1339_4561.jpg`)	domaine public	?	2097.2	172,159,133	0.23	sans objet	aucun	oui
+109	C5	408.67	2.57	doc	drift	Hamburg, Kunsthalle, Caspar David Friedrich, Meeresufer im Mondschein.jpg (`work/pd_pool/p462.jpg`)	CC BY 4.0	4214×3412	775.7	94,93,82	0.21	sans objet	aucun	oui
+110	C5	411.24	3.55	doc	pull	Hjalmar Munsterhjelm - Moonlight over the Sea.jpg (`work/pd_pool/p463.jpg`)	Public domain	2600×1573	601.8	38,38,26	0.41	sans objet	aucun	oui
+111	C5	414.79	2.74	doc	pan_r	1835 Friedrich Meeresufer im Mondschein anagoria.JPG (`work/pd_pool/p457.jpg`)	Public domain	4705×3485	299.7	90,90,84	0.18	sans objet	aucun	oui
+112	C5	417.52	2.33	doc	push	Portrait of a gentleman by Alfred Thomas Agate.jpg (`work/pd_pool/p395.jpg`)	Public domain	1448×1450	202.9	162,163,155	0.12	sans objet	aucun	oui
+113	C5	419.86	6.32	real	real	Mixkit 38859 — sunset seen at sea from a coast aerial shot	Mixkit Stock Video Free License	1920×1080	167.0	119,117,96	0.26	sans objet	aucun	oui
+114	C5	426.17	5.09	doc	pan_r	Coup de vent à Fécamp.jpg (`work/pd_pool/p249.jpg`)	Public domain	4208×2242	504.2	136,137,124	0.18	sans objet	aucun	oui
+115	C6	431.27	3.51	real	real	Mixkit 2574 — 	Mixkit Stock Video Free License	1920×1080	527.2	142,144,136	0.14	oui	aucun	oui
+116	C6	434.78	4.0	doc	pull	A68A nears South Georgia.jpg (`work/pd_pool/p283.jpg`)	Public domain	1658×1658	755.9	158,161,157	0.18	sans objet	aucun	oui
+117	C6	438.78	4.8	doc	pan_l	Barents' ship among the arctic ice.jpg (`work/pd_pool/p192.jpg`)	Public domain	2600×1728	3014.8	159,153,141	0.21	sans objet	aucun	oui
+118	C6	443.58	3.51	doc	carton	Glimpse of the Endurance Shackleton Expedition 1914-17 Hurley a090018.jpg (`work/pd_pool/p415.jpg`)	Public domain	1500×1100	345.4	159,171,186	0.20	oui	aucun	oui
+119	C6	447.09	4.77	doc	push	Carte d'Amérique du Sud (cercle de repérage), domaine public (`work/pd_pool/p282.jpg`)	CC0	2784×3499	2578.9	223,224,207	0.11	sans objet	aucun	oui
+120	C6	451.86	1.78	doc	drift	Antique gold compass (Unsplash).jpg (`work/pd_pool/p164.jpg`)	CC0	5005×3302	1239.1	126,116,111	0.23	sans objet	aucun	oui
+121	C6	453.64	4.47	doc	pull	Page from the logbook of the Dutch warship Medea in 1786.jpg (`work/pd_pool/p102.jpg`)	Public domain	1548×1149	1334.7	201,204,200	0.04	sans objet	aucun	oui
+122	C6	458.11	4.33	doc	pan_r	The 'Endurance', The pink glow of the rising sun shining on a pressure ridge, 1915 - photographed by Frank Hurley (3534602329).jpg (`work/pd_pool/p416.jpg`)	Public domain	14204×10652	846.9	163,161,183	0.15	sans objet	aucun	oui
